@@ -1,0 +1,24 @@
+[
+  {
+    "id": "tech-1",
+    "category": "computacao",
+    "categoryLabel": "Computação & Software",
+    "title": "Pixel Rogue: Labirinto das Sombras",
+    "summary": "Um jogo de ação e exploração roguelike 2D desenvolvido em Python com Pygame Zero, onde você atravessa labirintos gerados proceduralmente, coleta gemas místicas, enfrenta monstros nas sombras e desafia o Senhor das Sombras no 10º andar.",
+    "technologies": ["Python", "Pygame"],
+    "repoUrl": "",
+    "demoUrl": "https://github.com/joao-vsilva2/Pixel-Rogue",
+    "demoLabel": "Repositório"
+  },
+  {
+    "id": "edu-1",
+    "category": "educacao",
+    "categoryLabel": "Educação & Didática",
+    "title": "Plano de Aula - Os Erros Digitais",
+    "summary": "Plano de aula para o 9º ano focando em Pensamento Computacional, Arduino e Tinkercad. Em formato de desafios em equipe, estimula depuração de erros, autonomia e lógica além de copiar tutoriais, com avaliação por rubrica e missões reais práticas.",
+    "technologies": ["Computação Plugada", "BNCC", "PBL"],
+    "repoUrl": "",
+    "demoUrl": "https://docs.google.com/document/d/1sQGSXbxj_8GY2DdwbZ037qEGV7idHk4s/edit?usp=sharing&ouid=106522314028263655208&rtpof=true&sd=true",
+    "demoLabel": "Plano de Aula"
+  }
+]
